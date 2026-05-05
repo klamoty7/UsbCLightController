@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    USB device filter for light controllers.
+    Matches any USB device to allow broad compatibility.
+    For production use, specify vendor-id and product-id for your specific device.
+    
+    Example for a specific device:
+    <usb-device vendor-id="0x1234" product-id="0x5678" />
+    
+    Current configuration accepts all USB devices:
+-->
+<resources>
+    <usb-device />
+</resources>

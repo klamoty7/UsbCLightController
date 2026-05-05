@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">USB-C Light Controller</string>
+    <string name="status_connected">Połączono</string>
+    <string name="status_disconnected">Rozłączono</string>
+    <string name="status_no_device">Brak urządzenia</string>
+    <string name="power_on">WŁ</string>
+    <string name="power_off">WYŁ</string>
+    <string name="brightness_label">Jasność</string>
+    <string name="strobe_label">Stroboskop</string>
+    <string name="music_sync_label">Synchronizacja z muzyką</string>
+    <string name="scan_devices">Skanuj urządzenia USB</string>
+    <string name="permission_audio_required">Wymagane uprawnienie do mikrofonu dla synchronizacji muzyki</string>
+</resources>
